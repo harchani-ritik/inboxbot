@@ -1,0 +1,115 @@
+[
+  {
+    "id": "safety",
+    "name": "Product safety",
+    "keywords": [
+      "burning",
+      "smoke",
+      "spark",
+      "shock",
+      "fire",
+      "smell"
+    ],
+    "action": "route",
+    "team": "SAFETY",
+    "enabled": true
+  },
+  {
+    "id": "fraud",
+    "name": "Fraud or cash demand",
+    "keywords": [
+      "cash",
+      "bribe",
+      "extra money",
+      "₹",
+      "fake technician"
+    ],
+    "action": "route",
+    "team": "FRAUD_PREVENTION",
+    "enabled": true
+  },
+  {
+    "id": "legal",
+    "name": "Legal threat or repeat failure",
+    "keywords": [
+      "consumer forum",
+      "consumer court",
+      "lawyer",
+      "legal notice",
+      "third visit",
+      "third time"
+    ],
+    "action": "route",
+    "team": "ESCALATIONS",
+    "enabled": true
+  },
+  {
+    "id": "conduct",
+    "name": "Staff behaviour complaint",
+    "keywords": [
+      "rude",
+      "misbehav",
+      "abusive"
+    ],
+    "action": "route",
+    "team": "ESCALATIONS",
+    "enabled": true
+  },
+  {
+    "id": "vendor",
+    "name": "Supplier or invoice",
+    "keywords": [
+      "payment reminder",
+      "overdue",
+      "kindly arrange payment"
+    ],
+    "action": "route",
+    "team": "ACCOUNTS",
+    "enabled": true
+  },
+  {
+    "id": "sales",
+    "name": "Sales pitch",
+    "keywords": [
+      "partnership",
+      "book a demo",
+      "show you how"
+    ],
+    "action": "ignore",
+    "team": null,
+    "enabled": true
+  },
+  {
+    "id": "refund",
+    "name": "Refund or order",
+    "keywords": [
+      "refund",
+      "money back",
+      "KH-"
+    ],
+    "action": "route",
+    "team": "REFUNDS",
+    "enabled": true
+  },
+  {
+    "id": "cancel",
+    "name": "Cancellation request",
+    "keywords": [
+      "cancel"
+    ],
+    "action": "route",
+    "team": "SERVICE_DESK",
+    "enabled": true
+  },
+  {
+    "id": "installation",
+    "name": "New installation or booking",
+    "keywords": [
+      "install",
+      "new booking"
+    ],
+    "action": "route",
+    "team": "SERVICE_DESK",
+    "enabled": true
+  }
+]
